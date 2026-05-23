@@ -1,0 +1,68 @@
+:root {
+  /* === BACKGROUNDS === */
+  --bg-primary: #0a0610;
+  --bg-secondary: #110b1a;
+  --bg-elevated: #1a1226;
+  --bg-surface: #241832;
+
+  /* === ACCENT — VIOLET === */
+  --accent-primary: #6b21a8;
+  --accent-bright: #9333ea;
+  --accent-muted: #3b1564;
+  --accent-glow: rgba(147, 51, 234, 0.15);
+
+  /* === TEXTE === */
+  --text-primary: #ffffff;
+  --text-secondary: #b8a9c5;
+  --text-muted: #6b5a7d;
+  --text-accent: #9333ea;
+
+  /* === BORDURES & SÉPARATEURS === */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-accent: rgba(147, 51, 234, 0.4);
+  --border-hover: rgba(147, 51, 234, 0.6);
+
+  /* === OVERLAY & EFFETS === */
+  --overlay-dark: rgba(6, 0, 0, 0.8);
+  --overlay-red: rgba(107, 33, 168, 0.08);
+  --gradient-hero: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(107, 33, 168, 0.2) 0%,
+    transparent 70%
+  );
+  --gradient-testimonial: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(107, 33, 168, 0.12) 100%
+  );
+
+  /* === TYPOGRAPHIE === */
+  --font-display: var(--font-neue-haas, "Neue Haas Display"), "Helvetica Neue",
+    Helvetica, sans-serif;
+  --font-body: var(--font-inter, "Inter"), sans-serif;
+
+  --text-hero: clamp(3rem, 5.5vw, 5.5rem);
+  --text-h1: clamp(2.25rem, 4vw, 3.5rem);
+  --text-h2: clamp(1.5rem, 2.5vw, 2.25rem);
+  --text-h3: clamp(1.125rem, 1.5vw, 1.5rem);
+  --text-body: clamp(0.9375rem, 1.1vw, 1.125rem);
+  --text-small: clamp(0.8125rem, 0.9vw, 0.875rem);
+  --text-micro: 0.75rem;
+
+  /* === SPACING === */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-section: 8rem;
+
+  /* === MOTION === */
+  --ease-out: cubic-bezier(0.25, 0, 0, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 0.2s;
+  --duration-normal: 0.3s;
+  --duration-slow: 0.5s;
+}
